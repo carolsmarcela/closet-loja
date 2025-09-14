@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Closet em Movimento — Loja</title>
+<meta name="description" content="Loja online com peças novas, lançamentos semanais e atendimento pelo Instagram.">
+<style>
+:root{
+  --bg:#fffdfb; --bg-alt:#f7f6ff; --ink:#1f1b2d; --muted:#6b6b6b;
+  --brand:#3b7a57; --accent:#8f7bd3; --card:#ffffff;
+  --shadow:0 10px 30px rgba(0,0,0,.06); --r:16px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit}
+img{max-width:100%;display:block}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* Header */
+.site-header{position:sticky;top:0;background:rgba(255,255,255,.85);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid #eee;z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.brand-logo{font-size:28px}
+.nav a{margin-left:18px;text-decoration:none}
+.nav .btn-small{padding:8px 12px;border:1px solid var(--ink);border-radius:999px}
+
+/* Hero */
+.hero{background:linear-gradient(90deg,var(--bg),var(--bg-alt));padding:56px 0}
+.hero-inner{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+.hero h1{font-size:40px;margin:0 0 10px}
+.hero p{font-size:18px;color:var(--muted);margin:0 0 20px}
+.badges{display:flex;gap:10px;flex-wrap:wrap}
+.badge{padding:6px 10px;border-radius:999px;background:#eef1ff;color:#3b2f7a;font-size:12px}
+.card-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ph{height:160px;border-radius:var(--r);box-shadow:var(--shadow);background:#eee}
+
+/* Sections */
+.section{padding:64px 0}
+.section-alt{background:var(--bg-alt)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:20px}
+ul.bullets{padding-left:18px}
+ul.bullets li{margin:8px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:16px}
+.step .num{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:999px;background:var(--accent);color:white;font-weight:700;margin-bottom:6px}
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ph-card{height:220px;background:#eee;border-radius:var(--r);box-shadow:var(--shadow)}
+.muted{color:var(--muted)} .small{font-size:12px}
+
+/* Buttons */
+.btn{display:inline-block;padding:12px 18px;border-radius:999px;background:var(--brand);color:white;text-decoration:none;font-weight:700;border:none;cursor:pointer}
+.btn:hover{opacity:.92}
+.btn-outline{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+
+/* Footer */
+.site-footer{padding:28px 0;border-top:1px solid #eee}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:12px}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero-inner,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+}
+@media (max-width:520px){
+  .steps{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .hero h1{font-size:32px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <span class="brand-logo" aria-hidden="true">🛍️</span>
+      <span class="brand-name">Closet em Movimento — Loja</span>
+    </div>
+    <nav class="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#como">Como compramos</a>
+      <a href="#novidades">Novidades</a>
+      <a class="btn btn-small" href="#contato">Falar com a loja</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <h1>Peças novas, sempre atuais.</h1>
+      <p>Loja online com itens novos, seleção caprichada e preço justo. Enviamos rápido e atendemos com carinho.</p>
+      <div class="badges">
+        <span class="badge">Peças novas</span>
+        <span class="badge">Lançamentos semanais</span>
+        <span class="badge">Envio para todo Brasil</span>
+        <span class="badge">Atendimento no Instagram</span>
+      </div>
+      <div style="margin-top:16px">
+        <a class="btn" href="#novidades">Ver novidades</a>
+        <a class="btn btn-outline" href="#contato">Como falar com a loja</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="card-grid">
+        <div class="ph" role="img" aria-label="Vitrine"></div>
+        <div class="ph" role="img" aria-label="Coleção"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="section">
+  <div class="container grid-2">
+    <div>
+      <h2>Sobre a loja</h2>
+      <p>Somos a <strong>Closet em Movimento</strong>, criada por Carol &amp; Denise. Trazemos <strong>peças novas</strong> de fornecedores confiáveis, com foco em qualidade, caimento e versatilidade.</p>
+      <ul class="bullets">
+        <li>Novas coleções todas as semanas</li>
+        <li>Qualidade e preço justo</li>
+        <li>Envio ágil e embalado com carinho</li>
+        <li>Atendimento próximo via Instagram</li>
+      </ul>
+    </div>
+    <div>
+      <div class="card">
+        <h3>Nosso compromisso</h3>
+        <p>Descrição honesta (tamanho, tecido, medidas) e resposta rápida.</p>
+        <h3>Trocas &amp; devoluções</h3>
+        <p>Seguimos o CDC. Dúvidas? Fale com a gente no Instagram.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como" class="section section-alt">
+  <div class="container">
+    <h2>Como compramos</h2>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span>
+        <h3>Seleção</h3>
+        <p>Escolhemos fornecedores e peças novas alinhadas às tendências e ao seu dia a dia.</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <h3>Produção</h3>
+        <p>Fotos reais, medidas e descrição completa para você comprar com segurança.</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <h3>Compra</h3>
+        <p>Feche o pedido pelo Instagram (Direct). Aceitamos PIX e combinados.</p>
+      </div>
+      <div class="step">
+        <span class="num">4</span>
+        <h3>Envio</h3>
+        <p>Postamos rápido. Você recebe o código de rastreio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="novidades" class="section">
+  <div class="container">
+    <h2>Novidades da semana</h2>
+    <p class="muted">Galeria demonstrativa — troque por fotos reais da coleção.</p>
+    <div class="gallery">
+      <div class="ph-card"></div>
+      <div class="ph-card"></div>
+      <div class="ph-card"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="section section-alt">
+  <div class="container grid-2">
+    <div>
+      <h2>Fale com a loja</h2>
+      <p>Por enquanto o atendimento é pelo Instagram:</p>
+      <p><a class="btn" target="_blank" rel="noopener" href="https://www.instagram.com/closetmovimento2025?igsh=eHNnY3lhNXJoaWRi&utm_source=qr">Abrir Instagram</a></p>
+      <p class="muted small">WhatsApp comercial: <strong>em breve</strong>.</p>
+    </div>
+    <form class="card" onsubmit="return semWhatsapp(event)">
+      <h3>Mensagem rápida</h3>
+      <label>Seu nome
+        <input type="text" id="nome" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:10px">
+      </label>
+      <label>Contato (WhatsApp/Email)
+        <input type="text" id="contato" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:10px">
+      </label>
+      <label>Sua mensagem
+        <textarea id="mensagem" rows="4" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:10px"></textarea>
+      </label>
+      <button class="btn" type="submit">Enviar</button>
+      <p class="muted small">*Enquanto o WhatsApp não sai, chame a gente no Instagram.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="ano"></span> Closet em Movimento — Loja</div>
+    <div class="muted small">Feito com ♥ por Carol &amp; Denise</div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('ano').textContent = new Date().getFullYear();
+function semWhatsapp(e){
+  e.preventDefault();
+  alert('O WhatsApp comercial estará disponível em breve. Por enquanto, fale com a loja pelo Instagram 😉');
+  return false;
+}
+</script>
+
+</body>
+</html>
