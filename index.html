@@ -3,224 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Closet em Movimento — Loja</title>
-<meta name="description" content="Loja online com peças novas, lançamentos semanais e pagamento por link (Pix/Cartão).">
+<title>Closet em Movimento</title>
 <style>
-:root{
-  /* PALETA LUMI — cores vivas e elegantes */
-  --bg:#fffdfb;
-  --ink:#1e1b1b;
-  --muted:#6b6b6b;
-  --brand:#6c5ce7;   /* roxo luminoso */
-  --accent:#00c2ff;  /* azul neon suave */
-  --warm:#ff8b5e;    /* coral para toques */
-  --card:#ffffff;
-  --ring:0 0 0 3px rgba(0,194,255,.18);
-  --shadow:0 10px 30px rgba(0,0,0,.07);
-  --r:16px;
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  height:100vh;text-align:center;color:#fff;
+  background:linear-gradient(135deg,#ff8c42,#ff0055,#6c5ce7,#00c2ff,#ffcc00);
+  background-size:400% 400%;
+  animation:gradient 12s ease infinite;
 }
-*{box-sizing:border-box}
-html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
-a{text-decoration:none;color:inherit}
-img{max-width:100%;display:block}
-
-.container{max-width:1150px;margin:0 auto;padding:0 20px}
-
-/* Header */
-.topbar{background:linear-gradient(90deg,var(--brand),var(--accent));color:#fff;font-weight:600}
-.topbar .container{display:flex;align-items:center;justify-content:center;padding:8px 20px;font-size:14px}
-.site-header{position:sticky;top:0;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid #eee;z-index:10}
-.header-inner{display:flex;align-items:center;justify-content:space-between;height:70px}
-.brand{display:flex;align-items:center;gap:12px}
-.brand .logo{font-size:28px}
-.brand .name{font-weight:800}
-.nav a{margin-left:18px}
-.btn,button{display:inline-block;padding:12px 18px;border-radius:999px;border:none;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;box-shadow:var(--shadow)}
-.btn:hover{opacity:.95}
-.btn-outline{background:transparent;border:2px solid var(--brand);color:var(--brand)}
-.btn-ghost{background:#0000;border:2px solid #0000}
-.badge{padding:6px 10px;border-radius:999px;background:#eef7ff;color:#114a66;font-size:12px;font-weight:700}
-
-/* Hero */
-.hero{padding:56px 0;background:
-  radial-gradient(1200px 300px at 10% -50%, rgba(108,92,231,.18), transparent),
-  radial-gradient(800px 200px at 90% -40%, rgba(0,194,255,.18), transparent)
+@keyframes gradient{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
 }
-.hero .inner{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
-.hero h1{font-size:44px;line-height:1.05;margin:0 0 12px}
-.hero p{color:var(--muted);font-size:18px;margin:0 0 16px}
-.pills{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 18px}
-.pills .pill{padding:8px 12px;border-radius:999px;background:#f4f1ff;color:#392f6c;font-weight:600}
-
-/* Section titles */
-.section{padding:58px 0}
-.section h2{font-size:28px;margin:0 0 14px}
-.section .muted{color:var(--muted)}
-
-/* Produtos */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
-.card .media{background:linear-gradient(135deg,#f7f7ff,#e8fbff);height:230px;display:grid;place-items:center}
-.card .media .ph{width:84%;height:70%;border-radius:12px;background:linear-gradient(135deg,#dcd6ff,#c7f2ff)}
-.card .body{padding:16px;display:flex;flex-direction:column;gap:10px}
-.price{font-weight:800;font-size:18px}
-.actions{display:flex;gap:10px;flex-wrap:wrap}
-.btn-pay{background:var(--accent);color:#002733}
-.btn-ig{background:var(--warm)}
-.notice{font-size:12px;color:var(--muted)}
-
-.highlight{background:linear-gradient(90deg,#fff6f2,#f2f9ff);border:1px dashed #e8e8e8;border-radius:12px;padding:14px}
-
-/* Footer */
-.site-footer{padding:28px 0;border-top:1px solid #eee}
-
-/* Floating Instagram */
-.floatbar{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;gap:10px}
-.floatbar a{display:inline-grid;place-items:center;width:54px;height:54px;border-radius:999px;background:var(--brand);color:#fff;font-size:22px;box-shadow:var(--shadow)}
-.floatbar a.ig{background:linear-gradient(200deg,#ff7a00,#ff007a,#7a00ff)}
-
-/* Responsive */
-@media (max-width:980px){.hero .inner{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:540px){.grid{grid-template-columns:1fr}.hero h1{font-size:34px}}
+.logo{
+  max-width:260px;margin-bottom:24px;
+}
+h1{
+  font-size:34px;margin-bottom:8px;font-weight:900;
+  text-shadow:0 2px 8px rgba(0,0,0,.25);
+}
+p{
+  font-size:18px;margin-bottom:24px;text-shadow:0 2px 8px rgba(0,0,0,.25)
+}
+a.btn{
+  display:inline-block;padding:14px 26px;border-radius:999px;
+  background:#fff;color:#1e1b1b;font-weight:800;font-size:18px;
+  box-shadow:0 6px 20px rgba(0,0,0,.25);transition:.2s;
+}
+a.btn:hover{transform:scale(1.05)}
 </style>
 </head>
 <body>
 
-<div class="topbar">
-  <div class="container">✨ Lançamentos toda semana · Envio para todo o Brasil · Trocas conforme CDC</div>
-</div>
+<img src="https://raw.githubusercontent.com/carolsmarcela/closet-loja/main/logo.png" alt="Closet em Movimento" class="logo">
+<h1>Closet em Movimento</h1>
+<p>Peças novas, sempre atuais 🌟</p>
+<a class="btn" href="https://www.instagram.com/closetmovimento2025" target="_blank">👉 Entrar no Instagram</a>
 
-<header class="site-header">
-  <div class="container header-inner">
-    <div class="brand">
-      <div class="logo" aria-hidden="true">🛍️</div>
-      <div class="name">Closet em Movimento — Loja</div>
-    </div>
-    <nav class="nav">
-      <a href="#novidades">Novidades</a>
-      <a href="#pagamento">Pagamento</a>
-      <a href="#contato" class="btn btn-ghost">Contato</a>
-    </nav>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="container inner">
-    <div>
-      <h1>Lumi ✨ mais cor, mais estilo, peças novas!</h1>
-      <p>Seleção caprichada, preço justo e atendimento com carinho. Pague por <strong>link seguro</strong> (Pix/Cartão) e receba no conforto da sua casa.</p>
-      <div class="pills">
-        <span class="pill">Peças novas</span>
-        <span class="pill">Lançamentos semanais</span>
-        <span class="pill">Envio para todo Brasil</span>
-        <span class="pill">Atendimento no Instagram</span>
-      </div>
-      <a class="btn" href="#novidades">Ver novidades</a>
-      <a class="btn btn-outline" href="#pagamento">Como pagar</a>
-    </div>
-    <div>
-      <div class="badge">Coleção (exemplo)</div>
-      <div class="card" style="margin-top:10px">
-        <div class="media"><div class="ph" aria-label="Destaque da coleção"></div></div>
-        <div class="body">
-          <div style="font-weight:800">Destaque “Aurora”</div>
-          <div class="price">R$ 189,90</div>
-          <div class="notice">Fotos ilustrativas — troque pela foto real depois.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="novidades" class="section">
-  <div class="container">
-    <h2>Novidades da semana</h2>
-    <p class="muted">Edite nome, preço e link de pagamento quando tiver os produtos. Por enquanto deixei 1 produto de exemplo com seu link PagBank.</p>
-
-    <div class="grid">
-
-      <!-- PRODUTO EXEMPLO: BORI -->
-      <article class="card">
-        <div class="media"><div class="ph" aria-label="Produto BORI"></div></div>
-        <div class="body">
-          <div style="font-weight:800">BORI (exemplo)</div>
-          <div class="price">R$ 10,00</div>
-          <div class="actions">
-            <a class="btn btn-pay" href="https://pag.ae/813WADZCR" target="_blank" rel="noopener">Pagar agora</a>
-            <a class="btn btn-ig" href="https://www.instagram.com/closetmovimento2025?igsh=eHNnY3lhNXJoaWRi&utm_source=qr" target="_blank" rel="noopener">Chamar no Instagram</a>
-          </div>
-          <div class="notice">Exemplo de botão de pagamento via PagBank</div>
-        </div>
-      </article>
-
-      <!-- Espaço para futuros produtos -->
-      <article class="card" style="opacity:.6">
-        <div class="media"><div class="ph" aria-label="Em breve"></div></div>
-        <div class="body">
-          <div style="font-weight:800">Produto em breve</div>
-          <div class="price">R$ --</div>
-          <div class="actions">
-            <a class="btn btn-outline" href="#contato">Quero saber quando chegar</a>
-          </div>
-          <div class="notice">Assim que tiver fotos e valor, a gente ativa o botão “Pagar agora”.</div>
-        </div>
-      </article>
-
-      <article class="card" style="opacity:.6">
-        <div class="media"><div class="ph" aria-label="Em breve 2"></div></div>
-        <div class="body">
-          <div style="font-weight:800">Produto em breve</div>
-          <div class="price">R$ --</div>
-          <div class="actions">
-            <a class="btn btn-outline" href="#contato">Quero saber quando chegar</a>
-          </div>
-          <div class="notice">Mais um slot reservado para lançamento.</div>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="highlight" style="margin-top:16px">
-      👉 Para cada novo produto, gere um <strong>link de pagamento</strong> no PagBank e substitua o <code>href</code> do botão “Pagar agora”.
-    </div>
-  </div>
-</section>
-
-<section id="pagamento" class="section">
-  <div class="container">
-    <h2>Formas de pagamento</h2>
-    <p class="muted">Usamos <strong>link seguro</strong> para pagamento (PagBank). Você pode pagar com Pix, cartão ou boleto — o sistema confirma automaticamente.</p>
-    <ul>
-      <li>Escolha o produto e clique em <strong>Pagar agora</strong>.</li>
-      <li>Você será direcionada(o) para o checkout seguro.</li>
-      <li>Após confirmação, combinamos o envio pelo Instagram.</li>
-    </ul>
-  </div>
-</section>
-
-<section id="contato" class="section">
-  <div class="container">
-    <h2>Fale com a loja</h2>
-    <p class="muted">Dúvidas sobre medidas, prazo e frete? Chama no Instagram:</p>
-    <p><a class="btn" href="https://www.instagram.com/closetmovimento2025?igsh=eHNnY3lhNXJoaWRi&utm_source=qr" target="_blank" rel="noopener">Abrir Instagram @closetmovimento2025</a></p>
-    <p class="muted">WhatsApp comercial: <strong>em breve</strong>.</p>
-  </div>
-</section>
-
-<footer class="site-footer">
-  <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px">
-    <div>© <span id="ano"></span> Closet em Movimento — Loja</div>
-    <div class="muted">Feito com ♥ por Carol &amp; Denise</div>
-  </div>
-</footer>
-
-<!-- Botão flutuante Instagram -->
-<div class="floatbar">
-  <a class="ig" href="https://www.instagram.com/closetmovimento2025?igsh=eHNnY3lhNXJoaWRi&utm_source=qr" target="_blank" aria-label="Instagram">📸</a>
-</div>
-
-<script>
-document.getElementById('ano').textContent = new Date().getFullYear();
-</script>
 </body>
 </html>
+
